@@ -1,0 +1,105 @@
+/* Page */
+.page {
+  min-height: 100vh;
+  background: #0f1115;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  color: white;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Card */
+.card {
+  background: #171b22;
+  border: 1px solid #2a2f38;
+  border-radius: 14px;
+  padding: 24px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Titles */
+h1,
+h2 {
+  margin-bottom: 18px;
+  font-weight: 600;
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form label {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.form input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  background: #11151b;
+  color: white;
+  outline: none;
+  transition: 0.2s;
+}
+
+.form input:focus {
+  border-color: #4f8cff;
+  box-shadow: 0 0 0 2px rgba(79, 140, 255, 0.25);
+}
+
+/* Button */
+.form button {
+  margin-top: 8px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #4f8cff;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.form button:hover {
+  background: #3d76e6;
+}
+
+/* Users list */
+.users-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.user-item {
+  padding: 12px;
+  background: #11151b;
+  border: 1px solid #2d333d;
+  border-radius: 10px;
+}
+
+.username {
+  font-weight: 600;
+}
+
+.email {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.empty {
+  color: #888;
+}
